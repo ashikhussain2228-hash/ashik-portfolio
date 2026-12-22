@@ -3,7 +3,8 @@
 Aspiring UI/UX designer. B.Tech Information Technology, 2nd year, Sathyabama Institute of Science and Technology, Chennai.
 
 ## Figma prototype
-"https://embed.figma.com/design/jAQOb4eM7pY3om0HCAOWqM/Ashik-Portfolio?node-id=2-2&embed-host=share"
+https://www.figma.com/proto/jAQOb4eM7pY3om0HCAOWqM/Ashik-Portfolio?node-id=2-2&starting-point-node-id=2-2
+
 ## Pages
 - Home
 - About
